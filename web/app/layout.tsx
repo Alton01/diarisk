@@ -33,18 +33,13 @@ export default function RootLayout({
                   Dia<span className="text-primary">Risk</span>
                 </Link>
                 <nav className="flex items-center gap-1 sm:gap-2">
-                  <Link
-                    href="/"
-                    className="rounded-md px-2 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground sm:px-3"
-                  >
-                    Check risk
-                  </Link>
+                  
                   <Link
                     href="/about"
                     className="rounded-md px-2 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground sm:px-3"
                   >
                     <span className="sm:hidden">About</span>
-                    <span className="hidden sm:inline">About the model</span>
+                    <span className="hidden sm:inline">About App</span>
                   </Link>
                   <ModeToggle />
                 </nav>

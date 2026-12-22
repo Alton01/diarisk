@@ -112,8 +112,8 @@ function Section({
   children: React.ReactNode
 }) {
   return (
-    <section aria-labelledby={id} className="space-y-4">
-      <h2 id={id} className="text-2xl font-semibold tracking-tight">
+    <section aria-labelledby={id} className="space-y-4 flex flex-col w-full items-center justify-center">
+      <h2 id={id} className="text-2xl font-semibold tracking-tight w-full items-center justify-center text-center">
         {title}
       </h2>
       {children}
@@ -123,7 +123,7 @@ function Section({
 
 export default function AboutPage() {
   return (
-    <div className="space-y-12">
+    <div className="space-y-12 flex flex-col w-full items-center justify-center max-w-7xl">
       {/* Intro */}
       <section className="space-y-4">
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
@@ -175,7 +175,7 @@ export default function AboutPage() {
 
       {/* Data */}
       <Section id="data" title="The data behind the model">
-        <div className="max-w-3xl space-y-3 text-muted-foreground">
+        <div className="max-w-7xl space-y-3 text-muted-foreground">
           <p>
             The model learned from the{" "}
             <span className="font-medium text-foreground">
@@ -283,7 +283,7 @@ export default function AboutPage() {
 
       {/* Performance */}
       <Section id="performance" title="How well it performs">
-        <p className="max-w-3xl text-muted-foreground">
+        <p className="max-w-7xl text-muted-foreground">
           These scores come from the 15% test set, about 38,000 responses the
           model never saw while it was being built.
         </p>
@@ -301,7 +301,7 @@ export default function AboutPage() {
             ))}
           </CardContent>
         </Card>
-        <p className="max-w-3xl text-sm text-muted-foreground">
+        <p className="max-w-7xl text-sm text-muted-foreground">
           The model was also checked separately for women and men and for each
           age group. Its estimates are well calibrated in every group. It finds
           fewer cases among adults under 40 and gives more false alarms after
@@ -312,7 +312,8 @@ export default function AboutPage() {
 
       {/* Risk bands and advice */}
       <Section id="bands" title="Risk bands and advice">
-        <div className="grid gap-4 sm:grid-cols-3">
+        <div className="max-w-7xl flex w-full"> 
+        <div className="grid w-full gap-4 sm:grid-cols-3">
           <div className="rounded-xl border-2 border-emerald-300 bg-emerald-50 p-4 dark:border-emerald-800 dark:bg-emerald-950/40">
             <p className="font-semibold text-emerald-700 dark:text-emerald-400">Low</p>
             <p className="text-sm">Below 10%</p>
@@ -326,12 +327,13 @@ export default function AboutPage() {
             <p className="text-sm">30% or more</p>
           </div>
         </div>
-        <p className="max-w-3xl text-muted-foreground">
+         </div>
+        <p className="max-w-7xl flex w-full text-muted-foreground">
           The advice is written by fixed rules, not by an AI chatbot, so the
           same answers always give the same advice. The rules follow these
           guidelines:
         </p>
-        <ul className="max-w-3xl list-disc space-y-2 pl-5 text-sm text-muted-foreground">
+        <ul className="max-w-7xl flex flex-col w-full list-disc space-y-2 pl-5 text-sm text-muted-foreground">
           {GUIDELINES.map((item) => (
             <li key={item}>{item}</li>
           ))}
@@ -351,7 +353,7 @@ export default function AboutPage() {
             </li>
           ))}
         </ol>
-        <p className="max-w-3xl text-muted-foreground">
+        <p className="max-w-7xl text-muted-foreground">
           The website and the API are two separate projects on Vercel. The
           trained model is a small file loaded once when the API starts, so
           each result takes a fraction of a second. The &quot;what if&quot;
@@ -385,7 +387,7 @@ export default function AboutPage() {
 
       {/* Limits */}
       <Section id="limits" title="Important limits">
-        <Card>
+        <Card className="max-w-7xl w-full">
           <CardHeader>
             <CardTitle>A screening aid, not a diagnosis</CardTitle>
             <CardDescription>Please keep these points in mind.</CardDescription>
