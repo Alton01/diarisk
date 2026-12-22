@@ -1,5 +1,6 @@
 """DiaRisk API: receives a person's answers and returns their diabetes risk with explanations and advice."""
 
+# os reads settings from the environment, such as the allowed website address.
 import os
 
 from fastapi import FastAPI
