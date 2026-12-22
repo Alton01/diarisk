@@ -1,6 +1,7 @@
 """Loads the trained DiaRisk model and turns a person's 17 answers into a risk estimate with SHAP explanations."""
 
 import json
+from collections.abc import Mapping
 import math
 from pathlib import Path
 
@@ -37,7 +38,7 @@ def risk_band(probability: float) -> str:
     return "high"
 
 
-def predict(answers: dict[str, float]) -> dict:
+def predict(answers: Mapping[str, float]) -> dict:
     """Return the risk, its band, and how much each answer pushed the risk up or down."""
     values = dict(answers)
     values["BMI"] = min(values["BMI"], BMI_CAP)          # same BMI cap as in training
