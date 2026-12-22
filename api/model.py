@@ -42,7 +42,10 @@ def predict(answers: dict[str, float]) -> dict:
     values = dict(answers)
     values["BMI"] = min(values["BMI"], BMI_CAP)          # same BMI cap as in training
 
+    #puts the answers in the exact training order, as a single row.
+
     row = np.array([[values[f] for f in FEATURES]], dtype=np.float32)
+    #packages the row with the same names and types the model was trained on.
     dmatrix = xgb.DMatrix(row, feature_names=FEATURES, feature_types=_booster.feature_types)
 
     probability = float(_booster.predict(dmatrix)[0])
@@ -64,7 +67,7 @@ def predict(answers: dict[str, float]) -> dict:
             "shap": round(float(shap_values[i]), 4),
             "points": round((_sigmoid(running) - before) * 100, 2),
         })
-
+    #sends back the probability, band, starting risk and each factor's contribution, rounded for display.
     return {
         "probability": round(probability, 4),
         "band": risk_band(probability),
