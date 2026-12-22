@@ -185,8 +185,7 @@ export default function AboutPage() {
             </span>
             , built from the 2015 Behavioral Risk Factor Surveillance System
             (BRFSS), a yearly health survey run by the US Centers for Disease
-            Control and Prevention. The cleaned version used here is published
-            on Kaggle and holds 253,680 adult responses with no missing values.
+            Control and Prevention. The data used is gotten from Kaggle.
           </p>
           <p>
             Each response records whether the person had been told they have
