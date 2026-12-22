@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowRight, Lock } from "lucide-react"
+import { BuiltBy } from "@/components/built-by"
 
 import { buttonVariants } from "@/components/ui/button"
 import {
