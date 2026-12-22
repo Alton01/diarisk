@@ -1,6 +1,5 @@
 "use client"
-
-import { useState } from "react"
+import { useState, type ReactNode } from "react"
 import {
   AlertTriangle,
   ArrowDown,
@@ -21,6 +20,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card"
+
 
 // Colours for each risk band, in light and dark mode
 const BAND_STYLES: Record<
@@ -184,7 +184,13 @@ function FactorRow({ item, maxAbs }: { item: Contribution; maxAbs: number }) {
   )
 }
 
-export function RiskResults({ result }: { result: RiskResponse }) {
+export function RiskResults({
+  result,
+  children,
+}: {
+  result: RiskResponse
+  children?: ReactNode
+}) {
   const [showAll, setShowAll] = useState(false)
   const style = BAND_STYLES[result.band]
 
@@ -297,7 +303,10 @@ export function RiskResults({ result }: { result: RiskResponse }) {
         </CardContent>
       </Card>
 
-      {/* 5. Safety notice */}
+     {/* 5. Extra sections passed in, such as the "what if" tool */}
+      {children}
+
+      {/* 6. Safety notice */}
       <Alert variant="destructive">
         <AlertTriangle />
         <AlertTitle>Get medical help promptly if you feel unwell</AlertTitle>

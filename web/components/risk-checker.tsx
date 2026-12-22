@@ -4,6 +4,7 @@ import { useRef, useState } from "react"
 
 import { RiskForm } from "@/components/risk-form"
 import { RiskResults } from "@/components/risk-results"
+import { WhatIf } from "@/components/what-if"
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert"
 import { predictRisk, type RiskRequest, type RiskResponse } from "@/lib/api"
 
@@ -50,7 +51,15 @@ export function RiskChecker() {
       )}
 
       <div ref={resultsRef} className="scroll-mt-20">
-               {result && lastRequest && <RiskResults result={result} />}
+                {result && lastRequest && (
+          <RiskResults result={result}>
+            <WhatIf
+              key={JSON.stringify(lastRequest)}
+              request={lastRequest}
+              original={result}
+            />
+          </RiskResults>
+        )}
       </div>
     </div>
   )
