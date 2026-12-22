@@ -3,6 +3,7 @@
 import { useRef, useState } from "react"
 
 import { RiskForm } from "@/components/risk-form"
+import { RiskResults } from "@/components/risk-results"
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert"
 import { predictRisk, type RiskRequest, type RiskResponse } from "@/lib/api"
 
@@ -49,15 +50,7 @@ export function RiskChecker() {
       )}
 
       <div ref={resultsRef} className="scroll-mt-20">
-        {result && lastRequest && (
-          // Temporary: replaced by the full results view in the next step
-          <Alert>
-            <AlertTitle>
-              Your estimated risk: {result.risk_percent.toFixed(1)}% ({result.band})
-            </AlertTitle>
-            <AlertDescription>{result.next_step}</AlertDescription>
-          </Alert>
-        )}
+               {result && lastRequest && <RiskResults result={result} />}
       </div>
     </div>
   )
