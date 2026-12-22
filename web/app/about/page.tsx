@@ -126,10 +126,11 @@ export default function AboutPage() {
   return (
     <div className="space-y-12 flex flex-col w-full items-center justify-center max-w-7xl">
       {/* Intro */}
-      <section className="space-y-4 w-full flex flex-col items-center justify-center text-center">
+      <section className="space-y-5 w-full flex flex-col items-center justify-center text-center">
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
           About the model
         </h1>
+        <BuiltBy />
         <p className="max-w-7xl text-muted-foreground">
           DiaRisk estimates an adult&apos;s chance of having diabetes or
           prediabetes from 17 everyday health and lifestyle answers. It then

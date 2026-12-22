@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import Link from "next/link"
+import { BuiltBy } from "@/components/built-by"
 
 import { ModeToggle } from "@/components/mode-toggle"
 import { ThemeProvider } from "@/components/theme-provider"
@@ -48,10 +49,14 @@ export default function RootLayout({
 
             <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8">{children}</main>
 
-            <footer className="border-t">
-              <div className="mx-auto max-w-5xl px-4 py-6 text-xs leading-relaxed text-muted-foreground">
-                DiaRisk is a screening aid, not a diagnosis. Only a blood test can confirm diabetes or
-                prediabetes. Your answers are processed to calculate your result and are never stored.
+             <footer className="border-t">
+              <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-6 text-xs leading-relaxed text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+                 <BuiltBy variant="inline" className="shrink-0" />
+                <p>
+                  DiaRisk is a screening aid, not a diagnosis. Only a blood test can confirm diabetes or
+                  prediabetes. Your answers are processed to calculate your result and are never stored.
+                </p>
+              
               </div>
             </footer>
           </div>
