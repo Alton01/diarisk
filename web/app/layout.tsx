@@ -28,7 +28,7 @@ export default function RootLayout({
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <div className="flex min-h-screen flex-col">
             <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur">
-              <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
+              <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-4">
                 <Link href="/" className="text-lg font-semibold tracking-tight">
                   Dia<span className="text-primary">Risk</span>
                 </Link>
