@@ -1,0 +1,156 @@
+{
+  "model_name": "DiaRisk XGBoost (tuned + monotonic constraints)",
+  "created": "2026-12-21",
+  "data_source": "CDC Diabetes Health Indicators (BRFSS 2015), Kaggle: alexteboul/diabetes-health-indicators-dataset",
+  "features": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age"
+  ],
+  "feature_ranges": {
+    "HighBP": [
+      0,
+      1
+    ],
+    "HighChol": [
+      0,
+      1
+    ],
+    "CholCheck": [
+      0,
+      1
+    ],
+    "BMI": [
+      12,
+      60
+    ],
+    "Smoker": [
+      0,
+      1
+    ],
+    "Stroke": [
+      0,
+      1
+    ],
+    "HeartDiseaseorAttack": [
+      0,
+      1
+    ],
+    "PhysActivity": [
+      0,
+      1
+    ],
+    "Fruits": [
+      0,
+      1
+    ],
+    "Veggies": [
+      0,
+      1
+    ],
+    "HvyAlcoholConsump": [
+      0,
+      1
+    ],
+    "GenHlth": [
+      1,
+      5
+    ],
+    "MentHlth": [
+      0,
+      30
+    ],
+    "PhysHlth": [
+      0,
+      30
+    ],
+    "DiffWalk": [
+      0,
+      1
+    ],
+    "Sex": [
+      0,
+      1
+    ],
+    "Age": [
+      1,
+      13
+    ]
+  },
+  "bmi_cap": 60,
+  "age_bands": {
+    "1": "18-24",
+    "2": "25-29",
+    "3": "30-34",
+    "4": "35-39",
+    "5": "40-44",
+    "6": "45-49",
+    "7": "50-54",
+    "8": "55-59",
+    "9": "60-64",
+    "10": "65-69",
+    "11": "70-74",
+    "12": "75-79",
+    "13": "80+"
+  },
+  "monotone_constraints": {
+    "HighBP": 1,
+    "HighChol": 1,
+    "CholCheck": -1,
+    "BMI": 1,
+    "Smoker": 1,
+    "Stroke": 1,
+    "HeartDiseaseorAttack": 1,
+    "PhysActivity": -1,
+    "Fruits": -1,
+    "Veggies": -1,
+    "HvyAlcoholConsump": 1,
+    "GenHlth": 1,
+    "MentHlth": 1,
+    "PhysHlth": 1,
+    "DiffWalk": 1,
+    "Sex": 0,
+    "Age": 1
+  },
+  "risk_bands": {
+    "low_below": 0.1,
+    "high_from": 0.3
+  },
+  "n_trees": 219,
+  "hyperparameters": {
+    "learning_rate": 0.1,
+    "max_depth": 4,
+    "min_child_weight": 3.1974093251647666,
+    "subsample": 0.6706114452386402,
+    "colsample_bytree": 0.6612351666045901,
+    "reg_lambda": 2.555190490538196,
+    "reg_alpha": 0.0011666922059309925,
+    "gamma": 1.5439439452140504
+  },
+  "test_metrics": {
+    "roc_auc": 0.8217,
+    "pr_auc": 0.4089,
+    "brier": 0.0989,
+    "recall_at_10pct": 0.8584,
+    "precision_at_10pct": 0.271,
+    "test_rows": 38052
+  },
+  "library_versions": {
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.10.0"
+  }
+}
