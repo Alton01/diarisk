@@ -32,28 +32,28 @@ export function BuiltBy({ variant = "pill", className }: BuiltByProps) {
     )
   }
 
-  return (
+    return (
     <a
       href={PORTFOLIO_URL}
       target="_blank"
       rel="noopener noreferrer"
       title="Visit Alton's portfolio"
       className={cn(
-        "group inline-flex items-center gap-2.5 rounded-full border bg-card py-1 pr-3.5 pl-1 text-sm shadow-sm outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring",
+        "group inline-flex items-center gap-2.5 rounded-full bg-blue-700 py-1 pr-3.5 pl-1 text-sm text-white shadow-sm outline-none transition-colors hover:bg-blue-800 focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-background dark:bg-blue-600 dark:hover:bg-blue-500",
         className
       )}
     >
       <span
-        className="flex size-7 items-center justify-center rounded-full bg-primary text-xs font-semibold text-primary-foreground"
+        className="flex size-7 items-center justify-center rounded-full bg-white text-xs font-semibold text-blue-700 dark:text-blue-600"
         aria-hidden
       >
         AO
       </span>
-      <span className="text-muted-foreground">
-        Built by <span className="font-semibold text-foreground">Alton</span>
+      <span className="text-blue-100">
+        Built by <span className="font-semibold text-white">Alton</span>
       </span>
       <ArrowUpRight
-        className="size-4 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-foreground"
+        className="size-4 text-blue-100 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white"
         aria-hidden
       />
       <span className="sr-only">(opens his portfolio in a new tab)</span>
