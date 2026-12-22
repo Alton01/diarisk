@@ -12,7 +12,7 @@ export function ModeToggle() {
     <Button
       variant="outline"
       size="icon"
-      className="relative"
+     className="relative rounded-full border border-border bg-background shadow-sm hover:bg-accent hover:text-accent-foreground"
       aria-label="Switch between light and dark mode"
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
     >
