@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og"
 
 export const alt =
-  "DiaRisk: a diabetes risk checker that explains each result with explainable AI"
+  "Diabetes Risk: a diabetes risk checker that explains each result with explainable AI"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -50,7 +50,7 @@ export default function OpengraphImage() {
               />
             </svg>
           </div>
-          <div style={{ fontSize: 56, fontWeight: 700, letterSpacing: -1 }}>DiaRisk</div>
+          <div style={{ fontSize: 56, fontWeight: 700, letterSpacing: -1 }}>Diabetes Risk</div>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>

@@ -18,16 +18,16 @@ const siteUrl =
     : "http://localhost:3000")
 
 const description =
-  "Check your risk of diabetes or prediabetes in about two minutes. DiaRisk uses an explainable XGBoost model to show which answers raised or lowered your risk, with practical advice and a clear next step. Your answers are never stored."
+  "Check your risk of diabetes or prediabetes in about two minutes. Diabetes Risk uses an explainable XGBoost model to show which answers raised or lowered your risk, with practical advice and a clear next step. Your answers are never stored."
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "DiaRisk: Diabetes Risk Checker",
-    template: "%s | DiaRisk",
+    default: "Diabetes Risk: Diabetes Risk Checker",
+    template: "%s | Diabetes Risk",
   },
   description,
-  applicationName: "DiaRisk",
+  applicationName: "Diabetes Risk",
   keywords: [
     "diabetes risk",
     "prediabetes",
@@ -45,14 +45,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/",
-    siteName: "DiaRisk",
-    title: "DiaRisk: Diabetes Risk Checker",
+    siteName: "Diabetes Risk",
+    title: "Diabetes Risk: Diabetes Risk Checker",
     description,
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "DiaRisk: Diabetes Risk Checker",
+    title: "Diabetes Risk: Diabetes Risk Checker",
     description,
   },
   robots: { index: true, follow: true },
@@ -81,7 +81,7 @@ export default function RootLayout({
             <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur">
               <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-4">
                 <Link href="/" className="text-lg font-semibold tracking-tight">
-                  Dia<span className="text-primary">Risk</span>
+                  Diabetes Risk
                 </Link>
                 <nav className="flex items-center gap-1 sm:gap-2">
                   
