@@ -1,4 +1,4 @@
-import type { Metadata } from "next"
+import type { Metadata, Viewport } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import Link from "next/link"
 import { BuiltBy } from "@/components/built-by"
@@ -7,13 +7,63 @@ import { ModeToggle } from "@/components/mode-toggle"
 import { ThemeProvider } from "@/components/theme-provider"
 import "./globals.css"
 
+
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] })
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] })
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000")
+
+const description =
+  "Check your risk of diabetes or prediabetes in about two minutes. DiaRisk uses an explainable XGBoost model to show which answers raised or lowered your risk, with practical advice and a clear next step. Your answers are never stored."
+
 export const metadata: Metadata = {
-  title: "Diabetes Risk: Diabetes Risk Checker",
-  description:
-    "Check your estimated risk of diabetes or prediabetes in two minutes, see what drives it, and get practical steps to lower it.",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "DiaRisk: Diabetes Risk Checker",
+    template: "%s | DiaRisk",
+  },
+  description,
+  applicationName: "DiaRisk",
+  keywords: [
+    "diabetes risk",
+    "prediabetes",
+    "diabetes risk calculator",
+    "explainable AI",
+    "XGBoost",
+    "SHAP",
+    "machine learning",
+    "health screening",
+  ],
+  authors: [{ name: "Alton Obinna Okwuonu", url: "https://altonobinna.com" }],
+  creator: "Alton Obinna Okwuonu",
+  category: "health",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "DiaRisk",
+    title: "DiaRisk: Diabetes Risk Checker",
+    description,
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "DiaRisk: Diabetes Risk Checker",
+    description,
+  },
+  robots: { index: true, follow: true },
+}
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
+  ],
+  colorScheme: "light dark",
 }
 
 export default function RootLayout({
