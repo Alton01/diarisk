@@ -127,8 +127,8 @@ export default function AboutPage() {
     <div className="space-y-12 flex flex-col w-full items-center justify-center max-w-7xl">
       {/* Intro */}
       <section className="space-y-5 w-full flex flex-col items-center justify-center text-center">
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
-          About the model
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl lg:text-4xl">
+          About the Application & Model
         </h1>
         <BuiltBy />
         <p className="max-w-7xl text-muted-foreground">
