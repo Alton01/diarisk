@@ -1,4 +1,4 @@
-// Types and helpers for talking to the DiaRisk FastAPI backend.
+// Types and helpers for talking to the Diabetes Risk FastAPI backend.
 
 export type Sex = "female" | "male"
 export type RiskBand = "low" | "moderate" | "high"

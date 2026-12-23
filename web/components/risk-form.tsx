@@ -221,7 +221,7 @@ export function RiskForm({ onSubmit, loading = false }: RiskFormProps) {
     const ageNumber = toNumber(age)
     if (!Number.isInteger(ageNumber) || ageNumber < 18 || ageNumber > 120) {
       found.age =
-        "Enter your age in whole years (18 to 120). DiaRisk is for adults only."
+        "Enter your age in whole years (18 to 120). DiabetesRisk is for adults only."
     }
     if (!sex) found.sex = "Choose one."
     const inchNumber = toNumber(inches)

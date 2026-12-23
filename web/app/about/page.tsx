@@ -13,9 +13,9 @@ import {
 } from "@/components/ui/card"
 
 export const metadata: Metadata = {
-  title: "About the model | DiaRisk",
+  title: "About the app | Diabetes Risk",
   description:
-    "How DiaRisk works: the data, the XGBoost model, how it was tuned, calibrated and explained, the software behind it, and how your answers are handled.",
+    "How Diabetes Risk works: the data, the XGBoost model, how it was tuned, calibrated and explained, the software behind it, and how your answers are handled.",
 }
 
 const STATS = [
@@ -132,7 +132,7 @@ export default function AboutPage() {
         </h1>
         <BuiltBy />
         <p className="max-w-7xl text-muted-foreground">
-          DiaRisk estimates an adult&apos;s chance of having diabetes or
+          Diabetes Risk estimates an adult&apos;s chance of having diabetes or
           prediabetes from 17 everyday health and lifestyle answers. It then
           shows which answers raised or lowered the estimate, gives practical
           advice based on public health guidelines, and recommends a next step.
@@ -165,8 +165,8 @@ export default function AboutPage() {
             Your answers are not saved
           </h2>
           <p className="text-sm leading-relaxed">
-            DiaRisk has no accounts and no database. Your answers travel over an
-            encrypted (HTTPS) connection to the DiaRisk server, are used once to
+            DiabetesRisk has no authentication accounts and no database. Your answers travel over an
+            encrypted (HTTPS) connection to the Diabetes Risk server, are used once to
             calculate your result, and are discarded as soon as the result is
             sent back. Nothing you enter is stored, shared or used to retrain
             the model. The only thing kept in your browser is your light or
@@ -190,7 +190,7 @@ export default function AboutPage() {
           <p>
             Each response records whether the person had been told they have
             diabetes or prediabetes (13.9% had) along with 21 health and
-            lifestyle answers. DiaRisk uses 17 of them: blood pressure,
+            lifestyle answers. Diabetes Risk uses 17 of them: blood pressure,
             cholesterol and whether it was checked, BMI, smoking, stroke, heart
             disease, physical activity, fruit, vegetables, heavy drinking,
             general health, days of poor mental and physical health, difficulty
@@ -274,7 +274,7 @@ export default function AboutPage() {
             </CardHeader>
             <CardContent className="text-sm leading-relaxed text-muted-foreground">
               SHAP values, calculated by XGBoost itself, split every estimate
-              into the share each answer contributed. DiaRisk converts them
+              into the share each answer contributed. Diabetes Risk converts them
               into percentage points that add up exactly from the average risk
               to your risk, which is what the factor bars show.
             </CardContent>
@@ -409,7 +409,7 @@ export default function AboutPage() {
                 not designed for pregnancy or for people already diagnosed.
               </li>
               <li>
-                DiaRisk is for adults aged 18 and over and does not replace
+                Diabetes Risk is for adults aged 18 and over and does not replace
                 advice from a doctor.
               </li>
             </ul>

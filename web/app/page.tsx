@@ -8,7 +8,7 @@ export default function Home() {
           Check your diabetes risk
         </h1>
         <p className="max-w-7xl text-center text-muted-foreground">
-          Answer a few quick questions about your health and lifestyle. DiaRisk
+          Answer a few quick questions about your health and lifestyle. Diabetes Risk
           estimates your chance of having diabetes or prediabetes, shows which
           answers raised or lowered it, and suggests practical next steps. It
           takes about two minutes and is for adults aged 18 and over.

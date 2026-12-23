@@ -11,7 +11,7 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] })
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "DiaRisk: Diabetes Risk Checker",
+  title: "Diabetes Risk: Diabetes Risk Checker",
   description:
     "Check your estimated risk of diabetes or prediabetes in two minutes, see what drives it, and get practical steps to lower it.",
 }
@@ -53,7 +53,7 @@ export default function RootLayout({
               <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-6 text-xs leading-relaxed text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
                  <BuiltBy variant="inline" className="shrink-0" />
                 <p>
-                  DiaRisk is a screening aid, not a diagnosis. Only a blood test can confirm diabetes or
+                  Diabetes Risk is a screening aid, not a diagnosis. Only a blood test can confirm diabetes or
                   prediabetes. Your answers are processed to calculate your result and are never stored.
                 </p>
               

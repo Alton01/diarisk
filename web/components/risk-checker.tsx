@@ -29,7 +29,7 @@ export function RiskChecker() {
     } catch (err) {
       setError(
         err instanceof TypeError
-          ? "Could not reach the DiaRisk server. Please check your connection and try again."
+          ? "Could not reach the Diabetes Risk server. Please check your connection and try again."
           : err instanceof Error
             ? err.message
             : "Something went wrong. Please try again."
